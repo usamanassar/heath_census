@@ -1,0 +1,18 @@
+{
+  "conditions": [
+    {
+      "name": "Diabetes",
+      "symptoms": ["Frequent urination", "Increased thirst", "Fatigue"],
+      "prevention": ["Healthy diet", "Regular exercise", "Avoid sugar"],
+      "treatment": "Insulin therapy and dietary management",
+      "imagesrc": "diabetes.jpg"
+    },
+    {
+      "name": "Thyroid",
+      "symptoms": ["Fatigue", "Weight gain", "Dry skin"],
+      "prevention": ["Balanced iodine intake", "Regular checkups"],
+      "treatment": "Hormone replacement therapy",
+      "imagesrc": "thyroid.jpg"
+    }
+  ]
+}
